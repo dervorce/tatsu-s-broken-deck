@@ -1,0 +1,17 @@
+{
+    "id": "TatsuBrokenDeck",
+    "name": "TatsuBrokenDeck",
+    "display_name": "Tatsu's Broken Deck",
+    "author": [
+        "Dervorce",
+        "Tatsu"
+    ],
+    "description": "Adds the Broken Deck Suggestion by user Tatsu",
+    "prefix": "dertatsu",
+    "main_file": "main.lua",
+    "priority": 0,
+    "badge_colour": "",
+    "badge_text_colour": "",
+    "version": "1.0.0",
+    "dependencies": []
+}
